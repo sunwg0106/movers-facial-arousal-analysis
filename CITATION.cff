@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Analysis code for Facial Expression as an Objective Marker of Emotional Arousal: A Multi-Method Validation on the MOVERS Dataset"
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Liping
+    affiliation: "Guangdong Women and Children Hospital"
+  - family-names: Sun
+    given-names: Weiguo
+    affiliation: "Guangdong Women and Children Hospital"
+    orcid: "https://orcid.org/0009-0008-6268-9671"
+version: 1.0.0
+date-released: 2026-12-23
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/sunwg0106/movers-facial-arousal-analysis"
+keywords:
+  - MOVERS dataset
+  - facial expression
+  - electrodermal activity
+  - emotional arousal
+  - cross-validation
+  - mixed-effects model
+  - reproducibility
+abstract: "Python analysis scripts for the MOVERS multimodal dataset, including segment-level regression, mixed-effects LOPO, and nested participant-grouped LOPO cross-validation."
