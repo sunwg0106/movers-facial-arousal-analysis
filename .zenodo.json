@@ -1,0 +1,37 @@
+{
+  "title": "Analysis code for Facial Expression as an Objective Marker of Emotional Arousal: A Multi-Method Validation on the MOVERS Dataset",
+  "description": "Python analysis scripts for the secondary analysis of the MOVERS multimodal dataset (Version 1.0.0; Nijjar et al., 2026). The pipeline performs chunked parsing of facial expression (AFFDEX/FER), electrodermal activity (EDA/GSR), photoplethysmography, pupillometry, and self-report ratings; within-participant standardisation; segment-level feature aggregation; and three out-of-sample validation schemes (segment-level LOSO regression, mixed-effects LOPO, and nested participant-grouped LOPO with participant-block permutation tests). The accompanying manuscript is a methodological demonstration of how held-out units affect estimates, why correlation is not prediction, and how missing covariates can create spurious associations. The raw MOVERS dataset (~13 GB) is not included and must be downloaded separately from PhysioNet under CC BY-NC-SA 4.0.",
+  "creators": [
+    {
+      "name": "Zhou, Liping",
+      "affiliation": "Guangdong Women and Children Hospital"
+    },
+    {
+      "name": "Sun, Weiguo",
+      "affiliation": "Guangdong Women and Children Hospital",
+      "orcid": "0009-0008-6268-9671"
+    }
+  ],
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "MOVERS dataset",
+    "facial expression",
+    "electrodermal activity",
+    "emotional arousal",
+    "cross-validation",
+    "mixed-effects model",
+    "methodological validation",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/p61j-pt17",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}
